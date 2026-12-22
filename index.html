@@ -10,9 +10,10 @@
 <meta property="og:description" content="Honest estimates, fast turnaround, work we guarantee. Call 817-246-8710.">
 <meta property="og:url" content="https://guaranteedautoxpress.com/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://guaranteedautoxpress.com/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Kaushan+Script&display=swap" rel="stylesheet">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,12 +50,14 @@ h1,h2,h3{font-family:"Archivo Black","Arial Black",Impact,sans-serif;font-weight
 .btn{display:inline-block;padding:14px 22px;border-radius:6px;font-weight:800;text-decoration:none;border:3px solid var(--red);text-transform:uppercase;letter-spacing:.5px;font-size:15px}
 .btn-solid{background:var(--red);color:#fff}.btn-solid:hover{background:var(--red-dk);border-color:var(--red-dk)}
 .btn-line{color:var(--yellow);border-color:var(--yellow)}.btn-line:hover{background:var(--yellow);color:#111}
-header{position:sticky;top:0;z-index:10;background:var(--yellow);border-bottom:4px solid #111}
+header{position:sticky;top:0;z-index:10;background:#111;border-bottom:6px solid var(--yellow)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:12px}
-.logo{display:block;text-decoration:none;height:74px}.logo-svg{height:74px;width:auto;display:block}
-nav a{margin-left:22px;text-decoration:none;color:#111;font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.4px}nav a:hover{color:var(--red)}
-.call-top{font-family:"Archivo Black",sans-serif;text-decoration:none;color:#fff;background:#111;padding:10px 16px;border-radius:6px;white-space:nowrap}.call-top:hover{background:var(--red)}
-.hero{background:#111;color:#fff;padding:84px 0 76px;border-bottom:8px solid var(--yellow)}
+.logo{display:block;text-decoration:none}.logo-img{height:72px;width:auto;display:block}
+nav a{margin-left:22px;text-decoration:none;color:#fff;font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.4px}nav a:hover{color:var(--yellow)}
+.call-top{font-family:"Archivo Black",sans-serif;text-decoration:none;color:#111;background:var(--yellow);padding:10px 16px;border-radius:6px;white-space:nowrap}.call-top:hover{background:#fff}
+.hero{background:#1a1a1a;color:#fff;padding:76px 0 72px;border-bottom:8px solid var(--yellow)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:36px;align-items:center}
+.hero-logo{width:100%;height:auto;max-width:440px;justify-self:center;filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))}
 .hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;max-width:760px;text-transform:uppercase}
 .hero h1 em{font-style:normal;color:var(--yellow)}
 .hero p{font-size:20px;color:#d8d8d8;max-width:620px;margin:18px 0 30px}
@@ -90,7 +93,8 @@ footer a{color:var(--yellow);text-decoration:none;font-weight:800}
 @media(max-width:720px){
   .call-top{display:none}
   header .wrap{height:70px;justify-content:center}
-  .logo,.logo-svg{height:60px}
+  .logo-img{height:58px}
+  .hero .wrap{grid-template-columns:1fr}.hero-logo{max-width:280px;order:-1}
   .hero{padding:56px 0}
   section{padding:52px 0}
   body{padding-bottom:64px}
@@ -102,7 +106,7 @@ footer a{color:var(--yellow);text-decoration:none;font-weight:800}
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#top"><svg class="logo-svg" viewBox="0 0 420 260" role="img" aria-label="Guaranteed Auto Xpress"><ellipse cx="210" cy="148" rx="200" ry="104" fill="#111"/><ellipse cx="210" cy="148" rx="184" ry="90" fill="#f7d117"/><text class="l-auto" x="210" y="146" text-anchor="middle" font-size="68" textLength="250" lengthAdjust="spacingAndGlyphs">AUTO</text><text class="l-auto" x="210" y="214" text-anchor="middle" font-size="68" textLength="330" lengthAdjust="spacingAndGlyphs">XPRESS</text><text class="l-gtd" x="210" y="68" text-anchor="middle" font-size="62" transform="rotate(-4 210 60)">Guaranteed</text></svg></a>
+    <a class="logo" href="#top"><img class="logo-img" src="logo-header.webp" width="360" height="247" alt="Guaranteed Auto Xpress"></a>
     <nav><a href="#services">Services</a><a href="#why">Why GAX</a><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; Location</a></nav>
     <a class="call-top" href="tel:+18172468710">817-246-8710</a>
   </div>
@@ -111,6 +115,7 @@ footer a{color:var(--yellow);text-decoration:none;font-weight:800}
 <main id="top">
 <div class="hero">
   <div class="wrap">
+   <div>
     <h1>Auto repair you can count on, <em>right here in White Settlement.</em></h1>
     <p>Honest estimates up front, most maintenance done while you wait, and every repair backed by our guarantee. Cars and trucks, domestic and import.</p>
     <div class="btns">
@@ -119,6 +124,8 @@ footer a{color:var(--yellow);text-decoration:none;font-weight:800}
     </div>
     <div class="badges"><span class="badge badge-red">Lube &amp; Tune</span><span class="badge badge-blue">Texas State Inspection</span></div>
     <div class="meta">8110 White Settlement Rd &middot; Mon&ndash;Fri 8:00 AM&ndash;5:30 PM</div>
+   </div>
+   <img class="hero-logo" src="logo.webp" width="800" height="550" alt="">
   </div>
 </div>
 
