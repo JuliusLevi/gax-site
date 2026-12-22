@@ -1,0 +1,8 @@
+<svg  viewBox="0 0 990 682" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Guaranteed Auto Xpress">
+<defs><style>@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@900&amp;family=Kaushan+Script&amp;display=swap");</style><mask id="m"><rect width="990" height="682" fill="#fff"/>
+<text x="492" y="108" text-anchor="middle" font-family="Kaushan Script" font-size="128" textLength="600" lengthAdjust="spacingAndGlyphs" fill="#000" stroke="#000" stroke-width="34" stroke-linejoin="round" transform="rotate(-3 492 70)">Guaranteed</text></mask></defs>
+<g mask="url(#m)"><ellipse cx="495" cy="352" rx="489" ry="320" fill="#2C4F6E"/><ellipse cx="495" cy="352" rx="468" ry="299" fill="#F7C818"/></g>
+<text x="492" y="327" text-anchor="middle" font-family="Rubik" font-weight="900" font-size="252" textLength="590" lengthAdjust="spacingAndGlyphs" fill="#2C4F6E">AUTO</text>
+<text x="494" y="509" text-anchor="middle" font-family="Rubik" font-weight="900" font-size="240" textLength="779" lengthAdjust="spacingAndGlyphs" fill="#2C4F6E">XPRESS</text>
+<text x="492" y="108" text-anchor="middle" font-family="Kaushan Script" font-size="128" textLength="600" lengthAdjust="spacingAndGlyphs" fill="#D6343A" transform="rotate(-3 492 70)">Guaranteed</text>
+</svg>
