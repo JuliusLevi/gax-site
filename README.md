@@ -1,9 +1,9 @@
 # guaranteedautoxpress.com
 
-Static site for Guaranteed Auto Xpress (8110 White Settlement Rd). Replaces the Repair Shop Websites site.
-No build step: index.html, 404.html, favicon.svg, robots.txt, sitemap.xml.
+Website for Guaranteed Auto Xpress, 8110 White Settlement Rd. GitHub Pages serves this folder from `main`, so a push is live in a minute or two.
 
-Content source: the old RSW site (Wayback snapshot 2026-02-10), rewritten. Phone 817-246-8710, M-F 8:00-5:30.
-
-Domain (12/11): registered at GoDaddy through RSW (eNom name-services.com NS), expires 2027-08-23, transfer-locked.
-Levi requested release from RSW 12/11. Site currently shows an RSW "Domain For Sale" page.
+- Words, reviews and services: `tools/content.py`. Every claim there needs a source.
+- Layout and pages: `tools/build.py`. Look: `style.css`. Booking and sign: `site.js`.
+- Build, then check: `python tools/build.py` and `python tools/check.py`. Never edit the built pages by hand.
+- `tools/old-urls.txt` lists the old Repair Shop Websites addresses. Each one forwards to the closest new page. Keep them.
+- Update RATING and REVIEWS in `content.py` now and then to match the Google profile.
