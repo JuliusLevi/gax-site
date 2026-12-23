@@ -134,7 +134,7 @@ HOME_FAQ = [
  ("Do I need an emissions test in Tarrant County?", "Yes, for most gas vehicles 2 through 24 model years old. Texas ended the safety inspection for non-commercial vehicles in 2025, but emissions testing stayed in Tarrant County."),
  ("Can I wait while you work on my car?", "Yes. We have a waiting area with a TV, cold drinks and Blue Bell ice cream for sale. For bigger jobs, we'll tell you up front if you should plan to leave it."),
  ("What are your hours?", "Monday through Friday, 8:00 AM to 5:30 PM. We're closed Saturday and Sunday."),
- ("Is the shop wheelchair accessible?", "Yes: parking, entrance, seating and restroom."),
+ ("Is the shop wheelchair accessible?", "The parking, entrance and waiting-room seating are. The restroom is not, so call us first if you need help planning your visit."),
 ]
 
 AREAS = [
