@@ -1,1 +1,16 @@
 __pycache__/
+
+# auto-github baseline
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+node_modules/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db

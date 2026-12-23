@@ -1,12 +1,13 @@
 /* GAX: colours come from the shop's own sign */
-:root{--ink:#111;--muted:#4a4a4a;--line:#e6e1cf;--cream:#fbf6e2;--yellow:#f7d117;--red:#d62f36;--red-dk:#b1222a;--blue:#1c5da8;--black:#111;--head:"Archivo Black","Arial Black",Impact,sans-serif;--script:"Kaushan Script","Brush Script MT",cursive}
+:root{--ink:#111;--muted:#4a4a4a;--line:#e6e1cf;--cream:#fbf6e2;--yellow:#f7d117;--red:#d62f36;--red-dk:#b1222a;--blue:#1c5da8;--black:#111;--head:"Archivo Black","Arial Black",Impact,sans-serif;--text:Archivo,Arial,sans-serif;--script:"Kaushan Script","Brush Script MT",cursive}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
 body{font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
 a{color:inherit}img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.12;text-wrap:balance}
 h2{font-size:clamp(27px,3.6vw,40px);text-transform:uppercase;margin-bottom:12px}
-h3{font-size:19px;margin-bottom:6px}
+/* Archivo Black closes the gap under the dot of a small i, so mixed-case headings use Archivo Bold */
+h3{font-family:var(--text);font-weight:700;word-spacing:.08em;font-size:20px;margin-bottom:6px}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
 section{padding:76px 0}
 .lead{color:var(--muted);max-width:680px;margin-bottom:34px;font-size:18px}
@@ -48,7 +49,7 @@ h1 em{font-style:normal;color:var(--yellow)}
 .proof .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
 .proof div div{padding:26px 14px;text-align:center;font-weight:700;font-size:15px;line-height:1.35}
 .proof .wrap>div+div{border-left:2px solid rgba(0,0,0,.16)}
-.proof strong{display:block;font-family:var(--head);font-weight:400;font-size:clamp(23px,2.7vw,33px);line-height:1.1;margin-bottom:4px}
+.proof strong{display:block;font-family:var(--text);font-weight:700;word-spacing:.08em;font-size:clamp(23px,2.7vw,33px);line-height:1.1;margin-bottom:4px}
 
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .card{display:block;text-decoration:none;border:2px solid #111;border-radius:8px;padding:22px;background:#fff;transition:background .15s,transform .15s}
@@ -79,7 +80,7 @@ a.card:hover{background:var(--yellow);transform:translateY(-3px)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
 .two img{border-radius:8px}
 details{border-bottom:2px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:800;font-size:18px}
+summary{cursor:pointer;font-family:var(--text);font-weight:700;word-spacing:.08em;font-size:18px}
 details p{margin-top:10px;color:var(--muted);max-width:760px}
 .hours{width:100%;border-collapse:collapse;margin:14px 0}.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td+td{text-align:right;font-weight:700}
 .map{width:100%;height:380px;border:0;border-radius:8px}
@@ -89,11 +90,11 @@ details p{margin-top:10px;color:var(--muted);max-width:760px}
 .page p{color:#dcdcdc;font-size:19px;max-width:720px;margin:16px 0 24px}
 .crumbs{font-size:14px;color:#aaa;margin-bottom:24px}.crumbs a{color:#ddd}
 .article{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:52px;align-items:start}
-.article h2{font-size:27px;margin:38px 0 10px;text-transform:none}.article h2:first-child{margin-top:0}
+.article h2{font-family:var(--text);font-weight:700;word-spacing:.08em;font-size:27px;margin:38px 0 10px;text-transform:none}.article h2:first-child{margin-top:0}
 .article p,.article li{max-width:68ch}.article p+p{margin-top:14px}
 .article ul{padding-left:20px;margin:12px 0}.article li{margin:7px 0}
 .side{position:sticky;top:110px;background:var(--yellow);border-radius:8px;padding:26px}
-.side h2,.side h3{font-size:23px;margin:0 0 10px}.side p{font-size:16px;margin-bottom:14px}
+.side h2,.side h3{font-family:var(--text);font-weight:700;word-spacing:.08em;font-size:23px;margin:0 0 10px}.side p{font-size:16px;margin-bottom:14px}
 .side .btn{display:block;text-align:center;margin-top:10px}
 .final{background:var(--red);color:#fff;text-align:center;padding:62px 0}.final p{margin:0 auto 24px;max-width:600px;font-size:19px}.final .btns{justify-content:center}
 .site-foot{background:#111;color:#c4c4c4;padding:52px 0 40px;font-size:15px}

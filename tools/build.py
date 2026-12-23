@@ -1,6 +1,6 @@
 """Builds every page of guaranteedautoxpress.com from tools/content.py.   python tools/build.py
 Pages are plain HTML in this folder (GitHub Pages serves them). Edit content.py or this file, never the built pages."""
-import json, re, sys
+import hashlib, json, re, sys
 from datetime import date
 from html import escape as e
 from pathlib import Path
@@ -14,6 +14,7 @@ BOOK = f"https://booking.tekmetric.com/?shop={SHOP}"
 CID = "https://www.google.com/maps?cid=15165557832638229674"
 DIR = "https://www.google.com/maps/dir/?api=1&amp;destination=Guaranteed+Auto+Xpress,+8110+White+Settlement+Rd,+White+Settlement,+TX+76108"
 TODAY = date.today().isoformat()
+CSSV = hashlib.md5((ROOT / 'style.css').read_bytes()).hexdigest()[:8]  # new address whenever the look changes
 
 BIZ = {"@type": "AutoRepair", "@id": URL + "/#shop", "name": "Guaranteed Auto Xpress", "alternateName": ["GAX", "Guaranteed Auto Express"], "url": URL + "/",
  "telephone": "+1-817-246-8710", "image": [URL + "/img/share.jpg", URL + "/logo.png"], "logo": URL + "/logo.png",
@@ -57,8 +58,8 @@ def page(path, title, desc, body, graph, preload="", index=True):
 <meta property="og:image" content="{URL}/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#111111">
 {preload}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Kaushan+Script&amp;display=swap">
-<link rel="stylesheet" href="/style.css?v={TODAY.replace("-", "")}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700&amp;family=Archivo+Black&amp;family=Kaushan+Script&amp;display=swap">
+<link rel="stylesheet" href="/style.css?v={CSSV}">
 <link rel="icon" href="/favicon.png" type="image/png">
 <script type="application/ld+json">{ld}</script>
 </head>
