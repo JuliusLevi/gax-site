@@ -138,9 +138,9 @@ HOME_FAQ = [
 ]
 
 AREAS = [
- ("White Settlement", "Home. We're at 8110 White Settlement Rd, just west of Cherry Lane."),
+ ("White Settlement", "Home. We're at 8110 White Settlement Rd."),
  ("West Fort Worth", "Straight out White Settlement Rd, or off I-30 and Loop 820."),
- ("Naval Air Station JRB and Lockheed Martin", "Just minutes away. We open at 8:00 AM."),
+ ("Naval Air Station JRB and Lockheed Martin", "Close by. We open at 8:00 AM."),
  ("Benbrook", "North on Loop 820."), ("Azle", "Down Highway 199 and Loop 820."), ("Saginaw and Watauga", "West and south on Loop 820."),
- ("Haltom City, Forest Hill and Crowley", "Farther out, but plenty of customers make the drive. Book ahead so we're ready for you."),
+ ("Haltom City, Forest Hill and Crowley", "Farther out, but you're welcome here. Book ahead so we're ready for you."),
 ]
